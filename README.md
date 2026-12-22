@@ -6,11 +6,13 @@ I study how speech models can tell **what was said** from **how it was said**. A
 
 I’m an AI undergraduate at **Beijing Language and Culture University** and a research assistant in the **SAIT Lab**, advised by Jinsong Zhang and Dengfeng Ke. At **Tencent Tianlai Lab**, I work on speech recognition and post-processing for voice input.
 
+[Google Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ) · [Research and tools on GitHub](https://github.com/TheGrSun?tab=repositories)
+
 ## Speech research
 
 ### RAPM · Cross-lingual prosody transfer
 
-**3rd place, English → Spanish** · Interspeech 2026 TOPI Challenge · SAIT team lead
+**3rd place, English → Spanish** · Interspeech 2026 TOPI Challenge · SAIT team lead and first author
 
 Can a speech translator borrow the right intonation from another speaker? We retrieved Spanish examples using English speech features. On the blind test, narrowing the search from 1,024 to 103 features helped with unseen speakers, though the MLP baseline still scored higher.
 
