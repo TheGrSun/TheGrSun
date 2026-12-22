@@ -7,7 +7,7 @@
 
 [Homepage](https://thegrsun.github.io/)　[中文主页](https://thegrsun.github.io/zh/)　[Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ)　[CV](https://thegrsun.github.io/assets/Xiaoyang-Luo-EN.pdf)
 
-I’m Xiaoyang Luo, an AI undergraduate at **Beijing Language and Culture University** and a research assistant in the SAIT Lab, advised by [Jinsong Zhang](https://faculty.blcu.edu.cn/zjs1/en/index.htm) and [Dengfeng Ke](https://faculty.blcu.edu.cn/kedengfeng/en/index.htm). At **Tencent Tianlai Lab**, I developed and deployed speech recognition post-processing for ChatterFly voice input.
+I’m Xiaoyang Luo, an AI undergraduate at **Beijing Language and Culture University** and a research assistant in the SAIT Lab, advised by [Jinsong Zhang](https://dblp.org/pid/56/728-1.html) and [Dengfeng Ke](https://dblp.org/pid/62/8051.html). At **Tencent Tianlai Lab**, I developed and deployed speech recognition post-processing for ChatterFly voice input.
 
 I study how **audio language models** connect speech with text and video. My work focuses on retrieving what a specific speaker said and checking whether the audio supports a model’s answer.
 
