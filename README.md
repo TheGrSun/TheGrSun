@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-[Homepage](https://thegrsun.github.io/)　[中文主页](https://thegrsun.github.io/zh/)　[Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ)　[CV](https://thegrsun.github.io/assets/Xiaoyang-Luo-EN.pdf)
+[Homepage](https://thegrsun.github.io/)　[中文主页](https://thegrsun.github.io/zh/)　[Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ)
 
 I’m Xiaoyang Luo, an AI undergraduate at **Beijing Language and Culture University** and a research assistant in the SAIT Lab, advised by [Jinsong Zhang](https://dblp.org/pid/56/728-1.html) and [Dengfeng Ke](https://scholar.google.com/citations?user=eka4yUgAAAAJ). At **Tencent Tianlai Lab**, I developed and deployed speech recognition post-processing for ChatterFly voice input.
 
