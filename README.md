@@ -6,7 +6,7 @@ I study how speech models can tell **what was said** from **how it was said**. A
 
 I’m an AI undergraduate at **Beijing Language and Culture University** and a research assistant in the **SAIT Lab**, advised by Jinsong Zhang and Dengfeng Ke. At **Tencent Tianlai Lab**, I work on speech recognition and post-processing for voice input.
 
-[Google Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ) · [Research and tools on GitHub](https://github.com/TheGrSun?tab=repositories)
+[Google Scholar](https://scholar.google.com/citations?user=bXqz5XEAAAAJ) · [Academic homepage](https://thegrsun.github.io/) · [中文主页](https://thegrsun.github.io/zh/)
 
 ## Speech research
 
