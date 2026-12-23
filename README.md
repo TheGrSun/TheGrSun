@@ -13,7 +13,7 @@ I study how **audio language models** connect speech with text and video. My wor
 
 ## Selected research
 
-**[RAPM](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM) · Cross-lingual prosody transfer** · *First author*<br>I led the SAIT team to **3rd place** in the English-to-Spanish track of the Interspeech 2026 TOPI Challenge. RAPM uses Spanish recordings to guide the rhythm and intonation of translated speech. [System report](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM/blob/main/InterspeechPaperRAPM.tex.pdf) · [中文介绍](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM/blob/main/README.zh-CN.md)
+**[RAPM](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM) · Cross-lingual prosody transfer** · *First author*<br>I led the SAIT team to **3rd place** in the English-to-Spanish track of the Interspeech 2026 TOPI Challenge. RAPM uses Spanish recordings to guide the rhythm and intonation of translated speech. [arXiv:2612.36535](https://arxiv.org/abs/2612.36535) · [Code](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM) · [中文介绍](https://github.com/TheGrSun/Interspeech2026-TOPI-RAPM/blob/main/README.zh-CN.md)
 
 **[What Words Cannot Carry](https://arxiv.org/abs/2612.01296) · Speech language model distillation**<br>We taught a speech model to write short notes about hesitation, stress, and tone so that a text-only teacher could use those cues during training.
 
